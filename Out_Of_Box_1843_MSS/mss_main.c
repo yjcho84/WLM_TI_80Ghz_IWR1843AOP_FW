@@ -4085,7 +4085,7 @@ int main (void)
 
     /* Debug Message: */
     System_printf ("**********************************************\n");
-    System_printf ("Debug: Launching the MMW Demo on MSS\n");
+    System_printf ("Debug-A: Launching the MMW Demo on MSS\n");
     System_printf ("**********************************************\n");
 
 
